@@ -38,3 +38,32 @@ The included `netlify.toml` sets the publish directory to the repository root.
 - LinkedIn may block automated profile access; no unverified work history or certificates have been invented.
 - GitHub stats and contribution widgets use public third-party endpoints and may occasionally be unavailable; the rest of the portfolio still works.
 - The Emotion Detection AI card links to the GitHub profile because a specific repository URL was not provided.
+
+## ✨ Key Features
+
+- Responsive portfolio design for desktop and mobile.
+- Dedicated About Me section.
+- Projects showcase with descriptions and links.
+- Technical skills and technologies overview.
+- Contact section for professional opportunities.
+- Clean and modern user interface.
+
+## 🛠️ How to Run Locally
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/rishabh7stack/MyPortfolio.git
+   ```
+
+2. Open the project folder:
+   ```bash
+   cd MyPortfolio
+   ```
+
+3. Open `index.html` in your browser.
+
+## 👨‍💻 Author
+
+**Rishabh Dhote**
+
+GitHub: https://github.com/rishabh7stack
