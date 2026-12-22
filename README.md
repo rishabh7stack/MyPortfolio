@@ -67,3 +67,7 @@ The included `netlify.toml` sets the publish directory to the repository root.
 **Rishabh Dhote**
 
 GitHub: https://github.com/rishabh7stack
+
+## 🚀 Project Status
+
+This portfolio is continuously evolving as I build projects, improve my coding skills, and explore new technologies.
